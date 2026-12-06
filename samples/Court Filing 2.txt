@@ -1,0 +1,112 @@
+PRECEDENTIAL
+
+ UNITED STATES COURT OF APPEALS
+ FOR THE THIRD CIRCUIT
+ ___________
+
+ Nos. 09-1205
+ ___________
+
+ UNITED STATES OF AMERICA
+
+ v.
+
+ PAUL SHENANDOAH,
+ Appellant
+ _____________
+
+ On Appeal from the United States District Court
+ for the Middle District of Pennsylvania
+
+ (D.C. No. 1-07-cr-00500-001)
+District Judge: The Honorable Christopher C. Conner
+ ___________
+
+ Submitted Under Third Circuit LAR 34.1(a)
+ October 2, 2009
+
+ BEFORE: McKEE, CHAGARES,
+ and NYGAARD, Circuit Judges.
+
+ (Filed : February 9, 2010)
+ ___________
+
+Frederick W. Ulrich, Esq.
+Thomas A. Thornton, Esq.
+Office of the Federal Public Defender
+100 Chestnut Street, Suite 306
+Harrisburg, PA 17101
+ Counsel for Appellant
+
+Martin C. Carlson, Esq.
+Theodore B. Smith, III, Esq.
+Office of the United States Attorney
+228 Walnut Street, PO Box 11754
+220 Federal Building and Courthouse
+Harrisburg, PA 17108
+ Counsel for Appellee
+
+ ___________
+
+ OPINION OF THE COURT
+ ___________
+
+NYGAARD, Circuit Judge.
+
+ Paul Shenandoah was indicted in December of 2007 for
+failing to register as a sex offender in violation of the Sex
+Offender Registration and Notification Act (SORNA), 18
+U.S.C. § 2250(1) and (2) and 42 U.S.C. § 14072(i)(1). He was
+also charged with two counts of knowingly and willfully
+providing false information to law enforcement officials
+
+ -2-
+regarding his federal sex offender registration offenses, in
+violation of 18 U.S.C. §§ 1001 and 1512(b)(3).
+
+ He pleaded not guilty and asked the District Court to
+dismiss the indictment, arguing that SORNA violated the Non-
+Delegation Doctrine, the Administrative Procedure Act, the Ex
+Post Facto Clause, the Due Process Clause, the Commerce
+Clause, the Tenth Amendment and his right to travel. The
+District Court denied the motion. United States v. Shenandoah,
+572 F.Supp.2d 566 (M.D. Pa. 2008). Shenandoah then pleaded
+guilty to failing to register as a sex offender under SORNA, but
+reserved his right to appeal the order refusing to dismiss the
+indictment. See F ED.R.C RIM.P. 11(a)(2); United States v.
+Zudick, 523 F.2d 848, 852 (3d Cir. 1975).
+
+ I.
+
+ The factual and procedural background of this appeal is
+straightforward and undisputed. An abbreviated recitation will
+suffice. Shenandoah, a New York resident, was convicted of
+third degree rape in February of 1996.1 He executed a New
+York state sexual offender registration form when he was
+paroled in February of 2002. This form requires, among other
+things, that he apprise New York of any changes in his home
+address and place of employment. Some time in August of
+
+ 1.
+ Under New York state law, third degree rape is,
+essentially, a form of statutory rape which involves, inter alia,
+sexual intercourse with another person less than seventeen years
+of age. See New York Penal Law § 130.25 (McKinney 2001).
+
+ -3-
+2007, Shenandoah’s employment as an iron worker required that
+he travel to, and relocate in, York County, Pennsylvania. He
+failed, however, either to register as a sex offender in
+Pennsylvania, or to modify his New York registration to reflect
+his change of residence and employment, leading to his
+indictment.
+
+ II.
+
+ The Adam Walsh Child Protection and Safety Act of
+2006, Pub.L. No. 109-248, 120 Stat. 587, was enacted to close
+the loopholes in previous sex offender registration legislation
+and to standardize registration across the states.2 See United
+States v. Ensminger, 567 F.3d 587, 588 (9th Cir. 2009). The
+Adam Walsh Act is divided into seven titles, the first of which
+contains SO

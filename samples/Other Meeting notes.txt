@@ -1,0 +1,12 @@
+Weekly team sync, Tuesday
+
+Attendees: Marc, Elena, Tom
+
+Updates: The new landing page ships on Friday. Elena will finish the pricing copy. Tom is fixing the mobile menu bug.
+
+Action items:
+- Marc to send the launch checklist
+- Elena to review the final copy
+- Tom to test on Android
+
+Next meeting: same time next week.

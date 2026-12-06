@@ -1,0 +1,46 @@
+/* Extra styles for the monitoring page. Loaded after styles.css. */
+.mon-brand { display: flex; align-items: center; gap: 0.75rem; margin: 0 0 1.6rem 0; }
+.mon-brand svg { filter: drop-shadow(0 0 10px rgba(255, 90, 31, 0.45)); }
+.page-eyebrow, .page-title, .page-sub { margin-left: 0; }
+
+[class*="st-key-mon_"] {
+  position: relative;
+  background: linear-gradient(180deg, var(--card-top) 0%, var(--card-bot) 100%);
+  border: none !important; border-radius: 22px; padding: 1.2rem 1.25rem 1.3rem 1.25rem;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.07) inset, 0 28px 50px -30px rgba(0, 0, 0, 1), 0 2px 6px rgba(0, 0, 0, 0.5);
+}
+[class*="st-key-mon_"]::before {
+  content: ""; position: absolute; inset: 0; padding: 1px; border-radius: inherit; pointer-events: none;
+  background: linear-gradient(150deg, rgba(255,255,255,0.30) 0%, rgba(255,255,255,0.05) 38%, rgba(255,255,255,0.03) 62%, rgba(255,255,255,0.14) 100%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor; mask-composite: exclude;
+}
+
+.mon-alert {
+  display: flex; gap: 0.8rem; align-items: flex-start; padding: 0.85rem 1.1rem; margin-bottom: 0.6rem;
+  border-radius: 16px; border: 1px solid var(--line);
+  background: linear-gradient(180deg, #17171A, #101012);
+}
+.mon-alert i { width: 9px; height: 9px; border-radius: 50%; margin-top: 0.38rem; flex: none; }
+.mon-alert b { display: block; font-size: 0.9rem; font-weight: 500; color: var(--ink); }
+.mon-alert span { font-size: 0.82rem; color: var(--muted); line-height: 1.5; }
+.mon-alert.ok i { background: var(--green); box-shadow: 0 0 10px rgba(94, 230, 160, 0.7); }
+.mon-alert.warn { border-color: rgba(255, 90, 31, 0.45); background: linear-gradient(180deg, rgba(255, 90, 31, 0.12), #101012); }
+.mon-alert.warn i { background: var(--orange); box-shadow: 0 0 10px rgba(255, 90, 31, 0.9); }
+.mon-alert.warn b { color: #FFB08F; }
+
+svg .ax { fill: #8C8C93; font-size: 10px; font-family: 'JetBrains Mono', monospace; }
+[data-testid="stPopover"] button { white-space: nowrap; }
+
+.mon-pill { margin-left: auto; display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.78rem;
+  font-family: 'JetBrains Mono', monospace; color: var(--muted); padding: 0.35rem 0.8rem; border-radius: 999px;
+  border: 1px solid var(--line); background: #101012; }
+.mon-pill i { width: 7px; height: 7px; border-radius: 50%; }
+.mon-pill.up i { background: var(--green); box-shadow: 0 0 8px rgba(94, 230, 160, 0.8); }
+.mon-pill.down i { background: var(--orange); }
+.st-key-mon_try, .st-key-mon_batch { margin-bottom: 1.2rem; }
+.mon-result { display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; align-items: baseline; margin-top: 0.9rem;
+  padding: 0.8rem 1rem; border-radius: 14px; background: #0C0C0E; border: 1px solid var(--line); }
+.mon-result b { font-size: 1.15rem; font-weight: 500; color: var(--ink); }
+.mon-result span { font-size: 0.82rem; color: var(--muted); }
+.st-key-mon_batch .helper { margin: 0.4rem 0 0.9rem 0; }
