@@ -1,13 +1,21 @@
-# Document classifier API
+    # Document classifier API
 
-This is the legal document classifier from [legal-doc-classifier](https://github.com/shadleforte-creator/legal-doc-classifier), put behind a small web API, with a page that shows how the service is doing once it has been running for a while.
+**Live demo:** [open the monitoring page](https://doc-classifier-api-gj69hmuqezckfnbynlbrbs.streamlit.app/)
 
-The model reads a document and says whether it is a contract, an NDA, an invoice, a court filing or something else. The Streamlit app in the other repo is for trying it by hand. This one is for the part that comes after: what happens when other programs start sending it documents all day.
+    This is the legal document classifier from [legal-doc-classifier](https://github.com/shadleforte-creator/legal-doc-classifier), put behind a small web API, with a page that shows how the service is doing once it has been running for a while.
 
-## What it does
+    The model reads a document and says whether it is a contract, an NDA, an invoice, a court filing or something else. The Streamlit app in the other repo is for trying it by hand. This one is for the part that comes after: what happens when other programs start sending it documents all day.
 
-- `POST /classify` takes text and returns the document type, a confidence score, the probability for each type, and the parties, dates and amounts it found.
-- `GET /health` says whether the service is up and which classes it knows.
+    ## What it looks like
+
+![Monitoring page with everything normal](docs/monitor-clear.png)
+
+![Monitoring page after unfamiliar documents, with a warning](docs/monitor-warning.png)
+
+    ## What it does
+
+    - `POST /classify` takes text and returns the document type, a confidence score, the probability for each type, and the parties, dates and amounts it found.
+    - `GET /health` says whether the service is up and which classes it knows.
 - `GET /stats` and `GET /alerts` summarise the request log.
 - Every request is logged with its label, confidence, size and response time. The document text is never stored.
 - A monitoring page reads that log, lets you send a document to the API, and warns when recent traffic looks different from what came before.
